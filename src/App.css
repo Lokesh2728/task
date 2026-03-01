@@ -1,38 +1,211 @@
-.App {
-  text-align: center;
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+margin:0;
+font-family:sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+text-align:center;
+padding-bottom:200px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.heart{
+font-size:90px;
+margin-top:200px;
+cursor:pointer;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.hint{
+margin-top:40px;
+font-size:20px;
+color:white;
 }
 
-.App-link {
-  color: #61dafb;
+.card{
+width:320px;
+height:180px;          /* control card height */
+margin:150px auto;
+padding:25px;
+background:white;
+border-radius:15px;
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+font-size:18px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.final{
+margin-top:200px;
+color:white;
+}
+
+button{
+padding:12px 28px;
+border:none;
+border-radius:25px;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.gate{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+
+.gate input{
+padding:10px;
+border-radius:8px;
+border:none;
+margin:10px;
+}
+
+.gate button{
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px){
+
+.container{
+padding:20px;
+}
+
+.hint{
+font-size:16px;
+margin-top:20px;
+}
+
+.card{
+width:90%;
+height:auto;
+padding:20px;
+margin:80px auto;
+font-size:16px;
+line-height:1.5;
+}
+
+.final{
+margin-top:120px;
+padding:0 15px;
+}
+
+button{
+width:100%;
+max-width:260px;
+font-size:15px;
+padding:12px;
+}
+
+/* Question page */
+
+.gate{
+padding:20px;
+text-align:center;
+}
+
+.gate h2{
+font-size:20px;
+}
+
+.gate p{
+font-size:16px;
+}
+
+.gate input{
+width:100%;
+max-width:260px;
+font-size:16px;
+}
+
+.gate button{
+width:100%;
+max-width:260px;
+}
+
+}
+
+.heartScreen{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+
+.heart{
+font-size:90px;
+cursor:pointer;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+
+.heartHint{
+margin-top:20px;
+font-size:20px;
+color:white;
+animation:bounce 1.5s infinite;
+}
+
+/* bouncing text */
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+.envelope{
+width:320px;
+height:200px;
+margin:150px auto;
+position:relative;
+perspective:1000px;
+}
+
+/* flap */
+
+.flap{
+position:absolute;
+width:100%;
+height:100%;
+background:#ff4d6d;
+clip-path:polygon(0 0,100% 0,50% 60%);
+transform-origin:top;
+transition:0.6s;
+}
+
+/* letter */
+
+.letter{
+position:absolute;
+width:100%;
+height:100%;
+background:white;
+border-radius:10px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+font-size:18px;
 }
